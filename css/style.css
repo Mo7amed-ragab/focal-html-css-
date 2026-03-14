@@ -1,0 +1,294 @@
+.container {
+  width: 1170px;
+  margin: auto;
+}
+.clearfix {clear: both;}
+/* --------------------- */
+.header .slider {
+  background-image: url(../img/mountain.jpg);
+  background-size: cover;
+  height: 570px;
+}
+.header .slider .intro {
+  padding-top: 200px;
+  color: #fff;
+}
+.header .slider .intro h2 {
+  width: 600px;
+  font-size: 50px;
+  margin: 0 auto;
+  border-top: 4px solid #fff;
+  border-bottom: 4px solid #fff;
+  padding: 5px 0;
+  color: #fff;
+}
+.header .slider .intro button {
+  cursor: pointer;
+  background: none;
+  margin-top: 30px;
+  font-size: 20px;
+  font-weight: bold;
+  border: 2px solid #fff;
+  padding: 10px 30px;
+  color: #fff;
+}
+.header .navbar {
+  background-color: #252f31;
+  color: #fff;
+  overflow: hidden;
+  text-transform: capitalize;
+}
+.header .navbar h2 {color: #fff;}
+.header .navbar span {color: #2ecc71;}
+.header .navbar ul {
+  float: right;
+  list-style: none;
+  padding-left: 0;
+  overflow: hidden;
+}
+.header .navbar ul li {
+  float: left;
+  padding: 10px;
+}
+.header .navbar ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+.header .navbar ul li.active a,
+.header .navbar ul li a:hover {color: #30b576;}
+/* ---------- */
+.features {
+  padding-top: 40px;
+  padding-bottom: 50px;
+  overflow: hidden;
+}
+.features .feat {
+  width: 33.333333%;
+  height: 150px;
+}
+/* --------------- */
+.about-me {
+  background-color: #f2f2f2;
+  overflow: hidden;
+}
+.about-me .image {width: 40%;}
+.about-me .image img {
+  width: 100%;
+  height: 525px;
+}
+.about-me .info {width: 60%;}
+.about-me .info h2 {margin: 20px 0 20px 40px;}
+.about-me .info > p {margin: 0 0 0 40px;}
+.about-me .info > p:last-of-type {margin-top: 20px;}
+.about-me .info .hobbies {
+  overflow: hidden;
+  margin: 10px 0 0 40px;
+}
+.about-me .info .hobbies > div {
+  float: left;
+  width: 50%;
+}
+.about-me .info .hobbies > div i {
+  float: left;
+  margin: 40px 16px 0 0;
+  height: 100px;
+}
+/*---------*/
+.my-skills {
+  overflow: hidden;
+  padding-top: 30px;
+  padding-bottom: 50px;
+}
+.my-skills .skills,
+.my-skills .progress {width: 50%;}
+.my-skills .skills h2 {margin: 25px 0 20px 40px;}
+.my-skills .skills p {margin: 0 0 10px 40px;}
+.my-skills .skills p:last-of-type {margin-top: 25px;}
+.my-skills .skills button {margin: 20px 0 0 40px;}
+.my-skills .progress .technique {margin-left: 50px;}
+.my-skills .progress .technique div {
+  background-color: #f2f2f2;
+  height: 25px;
+}
+.my-skills .progress .technique div span {
+  display: block;
+  background-color: #2dcc70;
+  height: 25px;
+  line-height: 25px;
+  text-align: right;
+  color: #fff;
+  font-weight: bold;
+}
+/* ------------- */
+.resume {
+  padding-top: 50px;
+  padding-bottom: 70px;
+  background-color: #f2f2f2;
+}
+.resume p {padding: 0 40px;}
+.resume button {margin-top: 15px;}
+/*---------*/
+.my-education {
+  overflow: hidden;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+.my-education .main {
+  width: 50%;
+  margin-right: 5%;
+}
+.my-education .exp {width: 45%;}
+.my-education .main h2 {margin: 25px 0 20px 40px;}
+.my-education .main p {margin: 0 0 10px 40px;}
+.my-education .main p:last-of-type {margin-top: 25px;}
+.my-education .exp h3 {
+  margin-top: 80px;
+  margin-bottom: 10px;
+}
+.my-education .exp span {
+  display: block;
+  margin-bottom: 10px;
+}
+.my-education .exp span:first-of-type {color: #999;}
+.my-education .exp span:last-of-type {
+  color: #fff;
+  background-color: #2dcc70;
+  display: inline-block;
+  padding: 4px 10px;
+}
+.my-education .exp hr {
+  background-color: #999;
+  border: 0;
+  height: 1px;
+  margin: 20px 0;
+}
+/* ------------- */
+.testimonials {
+  padding-top: 50px;
+  padding-bottom: 50px;
+  background-color: #f2f2f2;
+}
+.testimonials q {
+  font-size: 18px;
+  font-style: italic;
+  font-weight: bold;
+  color: #888;
+  line-height: 1.8;
+}
+.testimonials h3 {margin-bottom: 30px;}
+.testimonials ul {
+  list-style: none;
+  padding-left: 0;
+}
+.testimonials ul li {
+  border-radius: 18px;
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  border: 2px solid #2dcc70;
+  cursor: pointer;
+}
+.testimonials ul li.active,
+.testimonials ul li:hover {background-color: #2dcc70;}
+/* ------------ */
+.portfolio {
+  padding-top: 50px;
+  padding-bottom: 70px;
+}
+.portfolio p {margin-bottom: 30px;}
+.portfolio .our-work {overflow: hidden;}
+.portfolio .our-work > div {
+  float: left;
+  width: 33.333333%;
+  margin-bottom: 10px;
+}
+.portfolio .our-work > div img {
+  width: 92%;
+  margin: 10px;
+  padding: 3px;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  box-shadow: 10px 10px 12px #ccc;
+}
+/* -------------- */
+.contact {
+  background-color: #252f31;
+  overflow: hidden;
+  padding-top: 50px;
+  padding-bottom: 70px;
+}
+.contact .info {
+  width: 50%;
+  margin-right: 5%;
+}
+.contact h2 {
+  margin-left: 40px;
+  color: #fff;
+}
+.contact p {
+  margin-left: 40px;
+  color: #6a6e71;
+}
+.contact p strong{color: #d1d6da;}
+.contact .form {width: 45%;}
+.contact .form label{
+  display: block;
+  color: #d1d6da;
+  margin: 10px 0;
+}
+.contact .form input{
+  color: #fff;
+  background-color: #4b5557;
+  padding: 10px;
+  border: 0;
+  width: 80%;
+  margin-bottom: 10px;
+}
+.contact .form textarea{
+  color: #fff;
+  background-color: #4b5557;
+  padding: 10px;
+  border: 0;
+  width: 80%;
+  margin-bottom: 10px;
+  height: 300px;
+}
+.contact .form input[type="submit"]{
+  background-color: #191e22;
+  color: #fff;
+  padding: 10px 20px;
+  border: 0;
+  margin-top: 10px;
+  width: 30%;
+  cursor: pointer;
+}
+/* ----------------------- */
+.footer {
+  background-color: #191e22;
+  color: #6a6e71;
+  padding: 20px 0;
+  overflow: hidden;
+}
+.footer ul{
+  margin: 0 40px 0 0;
+  float: right;
+  list-style: none;
+}
+.footer ul li {display: inline-block;}
+.footer i{width: 24px;}
+/* -------------------------------------------- */
+.my-button {
+  border: 3px solid #2dcc70;
+  color: #2dcc70;
+  background: none;
+  cursor: pointer;
+  padding: 10px 30px;
+  font-weight: bold;
+}
+.txt-cent {text-align: center;}
+.fl-left {float: left;}
+h2, h3 {color: #777;}
+p {
+  color: #888;
+  line-height: 1.7;
+}
